@@ -50,27 +50,30 @@ function Footer() {
               <p className="footer-column-title">Links</p>
 
               <div className="footer-links">
-                <a
-                  className="footer-link"
-                  href="https://www.linkedin.com/in/shamira-n-874696144"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  LinkedIn
-                </a>
-
-                <span className="footer-link footer-email">
-                  Email
-                </span>
+              <a
+  className="footer-link"
+  href="https://www.linkedin.com/in/shamiranjuki/"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  LinkedIn
+</a>
 
                 <a
-                  className="footer-link"
-                  href="https://www.canva.com/design/DAGx1pe6f1E/rgSSFxqtBkSL8gmO_FobGA/view"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  CV
-                </a>
+  className="footer-link"
+  href="mailto:shamiranjuki@icloud.com"
+>
+  Email
+</a>
+
+                <a
+  className="footer-link"
+  href="/Shamira-Njuki-CV.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  CV
+</a>
               </div>
             </div>
           </div>
