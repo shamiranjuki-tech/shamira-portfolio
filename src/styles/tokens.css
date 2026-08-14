@@ -1,0 +1,80 @@
+:root {
+    --font-primary: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+    --colour-navy: #123c69;
+    --colour-gold: #d4af37;
+    --colour-champagne: #dacca4;
+    --colour-blush: #f2e9e4;
+    --colour-black: #1a1a1a;
+    --colour-white: #ffffff;
+  
+    --gradient-home: linear-gradient(
+      135deg,
+      #d9cba3 0%,
+      #d9cba3 50%,
+      #8e7d57 100%
+    );
+  
+    --gradient-project: linear-gradient(
+      135deg,
+      #f2e9e4 0%,
+      #f2e9e4 50%,
+      #cbbba0 100%
+    );
+  
+    --colour-background: #f2e9e4;
+    --colour-surface: rgba(255, 255, 255, 0.22);
+    --colour-text: #123c69;
+    --colour-text-soft: rgba(18, 60, 105, 0.72);
+    --colour-border: rgba(18, 60, 105, 0.18);
+    --colour-dark: #123c69;
+  
+    --container-max: 1440px;
+    --container-padding: 32px;
+  
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-20: 80px;
+    --space-24: 96px;
+    --space-32: 128px;
+  
+    --radius-small: 12px;
+    --radius-medium: 20px;
+    --radius-large: 30px;
+    --radius-pill: 999px;
+  
+    --shadow-soft: 0 20px 60px rgba(18, 60, 105, 0.08);
+    --shadow-card: 0 18px 45px rgba(18, 60, 105, 0.12);
+  
+    --transition-fast: 180ms ease;
+    --transition-base: 300ms ease;
+    --transition-slow: 500ms ease;
+  
+    --z-header: 100;
+    --z-menu: 200;
+  }
+  
+  @media (max-width: 900px) {
+    :root {
+      --container-padding: 24px;
+      --space-24: 80px;
+      --space-32: 96px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    :root {
+      --container-padding: 18px;
+      --space-20: 64px;
+      --space-24: 64px;
+      --space-32: 80px;
+    }
+  }

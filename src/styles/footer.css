@@ -1,0 +1,229 @@
+.site-footer {
+  position: relative;
+  z-index: 1;
+  background: var(--gradient-home);
+  color: var(--colour-navy);
+  padding: 110px 0 34px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(500px, 0.85fr);
+  gap: clamp(70px, 9vw, 150px);
+  align-items: start;
+}
+
+.footer-intro {
+  display: flex;
+  min-height: 560px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 52px;
+  color: var(--colour-navy);
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.footer-eyebrow {
+  display: none;
+}
+
+.footer-heading {
+  max-width: 760px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(4rem, 6.5vw, 7rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.055em;
+}
+
+.footer-heading::first-line {
+  color: var(--colour-navy);
+}
+
+.footer-intro > div::after {
+  display: block;
+  max-width: 680px;
+  margin-top: 30px;
+  color: var(--colour-black);
+  content: "Let’s turn pixels into possibilities - reach out anytime.";
+  font-family: var(--font-primary);
+  font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+  line-height: 1.5;
+}
+
+.footer-cta {
+  display: inline-flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 76px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--colour-navy);
+  padding: 16px 30px;
+  color: var(--colour-white);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition:
+    transform var(--transition-base),
+    background var(--transition-base);
+}
+
+.footer-cta:hover {
+  background: #0d3159;
+  color: var(--colour-white);
+  transform: translateY(-2px);
+}
+
+.footer-navigation {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.4fr) minmax(130px, 0.6fr);
+  gap: 72px;
+  padding-top: 10px;
+}
+
+.footer-column-title {
+  margin-bottom: 36px;
+  color: var(--colour-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 2.8vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  text-transform: none;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.footer-link {
+  position: relative;
+  color: var(--colour-black);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.45;
+}
+
+a.footer-link {
+  transition: color var(--transition-base);
+}
+
+a.footer-link:hover {
+  color: var(--colour-navy);
+}
+
+a.footer-link::after {
+  position: absolute;
+  right: 0;
+  bottom: -4px;
+  left: 0;
+  height: 1px;
+  background: var(--colour-navy);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition-base);
+}
+
+a.footer-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.footer-email {
+  cursor: default;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 42px;
+  padding-top: 26px;
+  color: var(--colour-black);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1000px) {
+  .site-footer {
+    padding-top: 90px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 80px;
+  }
+
+  .footer-intro {
+    min-height: auto;
+  }
+
+  .footer-navigation {
+    width: min(100%, 620px);
+  }
+
+  .footer-cta {
+    margin-top: 52px;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-footer {
+    padding: 72px 0 28px;
+  }
+
+  .footer-logo {
+    margin-bottom: 38px;
+    font-size: 1.8rem;
+  }
+
+  .footer-heading {
+    font-size: clamp(3.4rem, 15vw, 5.4rem);
+  }
+
+  .footer-intro > div::after {
+    margin-top: 24px;
+    font-size: 1rem;
+  }
+
+  .footer-cta {
+    min-height: 52px;
+    margin-top: 40px;
+    padding: 14px 24px;
+  }
+
+  .footer-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .footer-column-title {
+    margin-bottom: 26px;
+    font-size: 1.8rem;
+  }
+
+  .footer-links {
+    gap: 18px;
+  }
+
+  .footer-link {
+    font-size: 0.92rem;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 60px;
+  }
+}

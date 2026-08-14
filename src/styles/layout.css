@@ -1,0 +1,113 @@
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding-inline: var(--container-padding);
+  }
+  
+  .section {
+    padding-block: var(--space-24);
+  }
+  
+  .section-large {
+    padding-block: var(--space-32);
+  }
+  
+  .section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-8);
+    margin-bottom: var(--space-12);
+  }
+  
+  .section-heading {
+    max-width: 900px;
+    font-size: clamp(2.6rem, 6vw, 5.8rem);
+    line-height: 0.98;
+  }
+  
+  .section-copy {
+    max-width: 650px;
+    color: var(--colour-text-soft);
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+  }
+  
+  .page-title {
+    font-size: clamp(3.5rem, 9vw, 8.5rem);
+    line-height: 0.9;
+  }
+  
+  .eyebrow {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: 52px;
+    padding: 14px 24px;
+    border: 1px solid var(--colour-dark);
+    border-radius: var(--radius-pill);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition:
+      background var(--transition-base),
+      color var(--transition-base),
+      transform var(--transition-base);
+  }
+  
+  .button:hover {
+    transform: translateY(-2px);
+  }
+  
+  .button-primary {
+    background: var(--colour-dark);
+    color: var(--colour-white);
+  }
+  
+  .button-primary:hover {
+    background: #292929;
+  }
+  
+  .button-secondary {
+    background: transparent;
+    color: var(--colour-text);
+  }
+  
+  .button-secondary:hover {
+    background: var(--colour-dark);
+    color: var(--colour-white);
+  }
+  
+  .surface {
+    background: var(--colour-surface);
+    border-radius: var(--radius-large);
+  }
+  
+  @media (max-width: 900px) {
+    .section-header {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .section {
+      padding-block: var(--space-20);
+    }
+  
+    .section-large {
+      padding-block: var(--space-24);
+    }
+  
+    .button {
+      min-height: 48px;
+      padding: 12px 20px;
+    }
+  }
