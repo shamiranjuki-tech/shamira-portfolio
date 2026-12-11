@@ -1,3 +1,26 @@
+
+import karatHero from '../assets/images/projects/karat-souq/hero.png'
+import karatMoodboard from '../assets/images/projects/karat-souq/moodboard.png'
+import karatProvenance from '../assets/images/projects/karat-souq/provenance-research.png'
+import karatStoryboard from '../assets/images/projects/karat-souq/storyboard.png'
+import karatPassport from '../assets/images/projects/karat-souq/material-passport.png'
+import karatArchitecture from '../assets/images/projects/karat-souq/system-architecture.png'
+import karatBlender from '../assets/images/projects/karat-souq/blender-console.png'
+import karatPrototype from '../assets/images/projects/karat-souq/physical-prototype.png'
+import karatMadMapper from '../assets/images/projects/karat-souq/madmapper.png'
+import karatLensStudio from '../assets/images/projects/karat-souq/lens-studio.png'
+import karatOrigin from '../assets/images/projects/karat-souq/origin.png'
+import karatWeight from '../assets/images/projects/karat-souq/weight.png'
+
+import swahiliHero from '../assets/images/projects/swahili-heritage-museum/hero.png'
+import swahiliMoodboard from '../assets/images/projects/swahili-heritage-museum/swahili-moodboard.png'
+import swahiliDressResearch from '../assets/images/projects/swahili-heritage-museum/dress-research.png'
+import swahiliSpatialDiagram from '../assets/images/projects/swahili-heritage-museum/spatial-diagram.png'
+import swahiliStoryboard from '../assets/images/projects/swahili-heritage-museum/storyboard.png'
+import swahiliCardboard from '../assets/images/projects/swahili-heritage-museum/cardboard-prototype.png'
+import swahiliTekani from '../assets/images/projects/swahili-heritage-museum/tekani.png'
+import swahiliMisanaa from '../assets/images/projects/swahili-heritage-museum/misanaa.png'
+
 import amanaHero from '../assets/images/hero/amana.jpeg'
 import fourthTrimesterHero from '../assets/images/projects/fourth-trimester/fourth-trimester-hero.png'
 import globetotsHero from '../assets/images/hero/globetots.png'
@@ -139,6 +162,7 @@ export interface Project {
   prototypeLink?: ProjectLink
   documentationLink?: ProjectLink
   prototypeEmbedUrl?: string
+  videoUrl?: string
 
   overview: string
   problem: string
@@ -155,6 +179,322 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+
+  {
+    slug: 'karat-souq',
+    title: 'Karat Souq',
+    shortTitle: 'Karat Souq',
+    tagline: 'Every jewel holds a story.',
+    synopsis:
+      'A speculative jewellery evaluation experience exploring the intersection of luxury, material provenance, personal memory and future interactive technologies.',
+
+    year: '2026',
+
+    industry: 'Luxury Retail & Creative Technology',
+    service: 'Future User Interface & Experience Design',
+    role: 'Experience Designer & Creative Technologist',
+
+    categories: [
+      'Product Design',
+      'UX/UI Design',
+      'Experience Design',
+      'Creative Technology',
+    ],
+
+    tools: [
+      'Figma',
+      'Blender',
+      'MadMapper',
+      'Makey Makey',
+      'Lens Studio',
+      'Audacity',
+      'Adobe Premiere Pro',
+      '3D Printing',
+    ],
+
+    flagship: true,
+    featured: true,
+    order: 0.5,
+
+    heroImage: karatHero,
+    cardImage: karatHero,
+
+    videoUrl: '/videos/karat-souq.mp4',
+
+    liveLink: {
+      label: 'View Live Experience',
+      url: '/videos/karat-souq.mp4',
+    },
+
+    documentationLink: {
+      label: 'View Documentation',
+      url: 'https://app.notion.com/p/Karat-Souq-3e88861310dc8088b952c93ba84e9464?source=copy_link',
+    },
+
+    overview:
+      'Set in 2076, Karat Souq follows a granddaughter who inherits her late grandmother’s bracelet and brings it for evaluation. What begins as a conventional jewellery assessment becomes a journey through the object’s material history, cultural provenance and personal memories. Through a physical console, projected future user interfaces and a speculative Material Passport, the experience questions whether the true value of jewellery can ever be measured through its material properties alone.',
+
+    problem:
+      'Traditional jewellery evaluation prioritises authenticity, craftsmanship and financial value. However, records of ownership, alterations, cultural origins and personal significance can become fragmented or lost across generations.',
+
+    goal:
+      'To reimagine jewellery authentication as a tangible, emotionally engaging experience that connects technical evaluation with cultural provenance and the personal histories embedded within inherited objects.',
+
+    process: [
+      'Jewellery Authentication Research',
+      'Provenance & Material Passport Research',
+      'Speculative Design',
+      'Visual Direction',
+      'Interaction Storyboarding',
+      'Figma Interface Design',
+      '3D Modelling & Fabrication',
+      'Physical Computing',
+      'Projection Mapping',
+      'AR Prototyping',
+      'Sound Design & Filmmaking',
+    ],
+
+    highlights: [
+      {
+        title: 'Beyond Financial Value',
+        description:
+          'Exploring jewellery as a vessel for cultural identity, intergenerational memory and personal history rather than solely a financial asset.',
+      },
+      {
+        title: 'Future User Interface',
+        description:
+          'Designing a sequence of scanning, examination and discrepancy states through a luxury-inspired visual language, combining typography, animation, colour and sound.',
+      },
+      {
+        title: 'Physical-Digital Interaction',
+        description:
+          'Developing a console in Blender, fabricating it through 3D printing and experimenting with Makey Makey inputs and MadMapper projection mapping to connect physical interaction with digital feedback.',
+      },
+      {
+        title: 'The Material Passport',
+        description:
+          'Conceptualising an extended digital archive of provenance, ownership, alterations and an object’s journey, alongside an image-tracked augmented reality prototype developed in Lens Studio.',
+      },
+    ],
+
+    challenges: [
+      'Translating speculative jewellery research into a coherent physical-digital experience.',
+      'Balancing a luxury visual identity with the clarity of technical information.',
+      'Mapping digital interfaces onto a fabricated physical console.',
+      'Coordinating physical inputs, interface animations and audiovisual feedback.',
+      'Communicating a speculative future through a short narrative film.',
+    ],
+
+    rationale:
+      'The Contemporary Lush visual direction draws inspiration from Afrofuturism, luxury craftsmanship and cinematic future interfaces. Black and gold establish a sense of material value and sophistication, while cyan and red communicate changing system states. The physical scanning platform, dial and confirmation button position the jewellery itself at the centre of the interaction. Rather than treating a discrepancy as the end of an evaluation, Karat Souq uses it as the beginning of a deeper exploration of the object’s history.',
+
+    impact:
+      'The project resulted in a fabricated console, projected future user interfaces, physical computing experiments, an AR Material Passport prototype and a narrative short film. Together, these outcomes demonstrate how speculative design can bridge physical fabrication, digital interaction and emotional storytelling. Future development would focus on integrating the image-tracked AR experience developed in Lens Studio into the complete evaluation journey and demonstrating this interaction within the film.',
+
+    gallery: [
+      {
+        src: karatMoodboard,
+        alt: 'Afrofuturist Black Panther moodboard informing the Contemporary Lush visual direction',
+        type: 'moodboard',
+      },
+      {
+        src: karatProvenance,
+        alt: 'Research diagram mapping jewellery provenance from material sourcing to inheritance',
+        type: 'research',
+      },
+      {
+        src: karatStoryboard,
+        alt: 'Hand-drawn storyboard of the jewellery evaluation interaction',
+        type: 'sketch',
+      },
+      {
+        src: karatPassport,
+        alt: 'Material Passport interface exploring provenance, ownership, alterations and object history',
+        type: 'final-ui',
+      },
+      {
+        src: karatArchitecture,
+        alt: 'System architecture connecting physical inputs, projection mapping and augmented reality',
+        type: 'user-flow',
+      },
+      {
+        src: karatBlender,
+        alt: 'Three-dimensional console model developed in Blender',
+        type: 'process',
+      },
+      {
+        src: karatPrototype,
+        alt: 'Physical console fabricated using 3D printing',
+        type: 'physical-prototype',
+      },
+      {
+        src: karatMadMapper,
+        alt: 'Projection mapping and interface development in MadMapper',
+        type: 'process',
+      },
+      {
+        src: karatLensStudio,
+        alt: 'Image-tracked AR Material Passport prototype developed in Lens Studio',
+        type: 'process',
+      },
+      {
+        src: karatOrigin,
+        alt: 'Speculative origin interface revealing conflicting jewellery provenance information',
+        type: 'final-ui',
+      },
+      {
+        src: karatWeight,
+        alt: 'Physical console displaying the projected weight discrepancy interface during the final film',
+        type: 'installation',
+      },
+    ],
+  },
+
+
+  {
+    slug: 'swahili-heritage-museum',
+    title: 'Swahili Heritage Museum',
+    shortTitle: 'Swahili Heritage Museum',
+    tagline: 'Beyond the fabric, a language of its own.',
+    synopsis:
+      'An immersive cultural experience exploring the relationship between Swahili dress, domestic architecture and social communication through speculative world-building.',
+
+    year: '2026',
+
+    industry: 'Cultural Heritage & Immersive Technology',
+    service: 'Immersive Experience Design',
+    role: 'Experience Designer & Unreal Engine Developer',
+
+    categories: [
+      'Experience Design',
+      'Creative Technology',
+    ],
+
+    tools: [
+      'Unreal Engine',
+      'Physical Prototyping',
+      'Spatial Design',
+      'Notion',
+    ],
+
+    flagship: true,
+    featured: true,
+    order: 0,
+
+    heroImage: swahiliHero,
+    cardImage: swahiliHero,
+
+    videoUrl: '/videos/swahili-heritage-museum.mov',
+    
+    liveLink: {
+      label: 'View Live Experience',
+      url: '/videos/swahili-heritage-museum.mov',
+    },
+
+    documentationLink: {
+      label: 'View Documentation',
+      url: 'https://app.notion.com/p/Swahili-Heritage-Museum-3e98861310dc801bbb09e64ffd36a411?source=copy_link',
+    },
+
+
+    overview:
+      'Swahili Heritage Museum is an immersive digital environment exploring the paradigm shift from dress as social status to dress as social communication. Drawing upon my cultural heritage, I reimagined the traditional Swahili home as a speculative museum where architecture, kangas, lighting and spatial storytelling reveal the relationship between dress, identity and everyday life.',
+
+    problem:
+      'Cultural heritage is often presented through isolated objects and static exhibitions. This can overlook the relationships, language, emotions and social practices that give these objects meaning. The kanga, in particular, carries a cultural significance that extends far beyond its appearance.',
+
+    goal:
+      'To translate Swahili cultural research into an immersive spatial experience that encourages visitors to reconsider dress as a form of language, identity and social communication.',
+
+    process: [
+      'Cultural Research',
+      'Gallery Research',
+      'Paradigm Development',
+      'Spatial Mapping',
+      'Storyboarding',
+      'Physical Prototyping',
+      'Unreal Engine Development',
+      'User Testing',
+      'Iteration',
+    ],
+
+    highlights: [
+      {
+        title: 'The Kanga as Communication',
+        description:
+          'Exploring how textiles communicate identity, relationships, faith and cultural memory through colour, pattern and proverbial language.',
+      },
+      {
+        title: 'Spatial Storytelling',
+        description:
+          'Reinterpreting the progression of a traditional Swahili home through Daka, Tekani, Kiwanda, Misanaa and Ndani, moving from shared spaces towards increasingly intimate environments.',
+      },
+      {
+        title: 'Speculative World-Building',
+        description:
+          'Combining traditional architectural references with suspended artefacts, oversized textiles, contrasting lighting and unconventional spatial arrangements in Unreal Engine.',
+      },
+      {
+        title: 'User Testing & Evaluation',
+        description:
+          'Gathering feedback from five participants across different cultural backgrounds to evaluate cultural representation, spatial storytelling and conceptual clarity.',
+      },
+    ],
+
+    challenges: [
+      'Translating extensive cultural research into a coherent and meaningful spatial narrative.',
+      'Balancing traditional Swahili architectural references with a surreal, futuristic visual identity.',
+      'Overcoming technical difficulties with Unreal Engine, including project rebuilds, materials and player navigation.',
+      'Communicating cultural meaning to visitors with different levels of familiarity with Swahili heritage.',
+    ],
+
+    rationale:
+      'The spatial progression draws upon the transition from semi-public to private areas within a traditional Swahili home. Open skies and natural lighting reference the coastal environment, while suspended kangas and cultural artefacts challenge conventional museum presentation. Ndani deliberately contrasts the preceding spaces through enclosure, pink and blue lighting and single-sided textile materials that reveal themselves as the visitor changes perspective. These design decisions encourage visitors to discover cultural meaning through movement and interpretation.',
+
+    impact:
+      'The project resulted in a navigable Unreal Engine environment that combines cultural heritage with speculative spatial design. Testing with five participants revealed that cultural familiarity does not necessarily translate into an understanding of the spatial narrative. These findings informed the next stage of development: contextual guidance and interactive sound-based storytelling through spoken proverbs.',
+
+    
+      gallery: [
+        {
+          src: swahiliMoodboard,
+          alt: 'Swahili cultural research and visual moodboard',
+          type: 'moodboard',
+        },
+        {
+          src: swahiliDressResearch,
+          alt: 'Research mapping the kanga as a form of lived communication',
+          type: 'research',
+        },
+        {
+          src: swahiliSpatialDiagram,
+          alt: 'Spatial progression from shared to private domestic spaces',
+          type: 'user-flow',
+        },
+        {
+          src: swahiliCardboard,
+          alt: 'Low-fidelity cardboard spatial prototype',
+          type: 'physical-prototype',
+        },
+        {
+          src: swahiliStoryboard,
+          alt: 'AI-assisted conceptual storyboard of the immersive experience',
+          type: 'process',
+        },
+        {
+          src: swahiliTekani,
+          alt: 'Tekani textile corridor developed in Unreal Engine',
+          type: 'process',
+        },
+        {
+          src: swahiliMisanaa,
+          alt: 'Misanaa domestic living environment',
+          type: 'installation',
+        },
+      ],
+  
+  },
+
   {
     slug: 'linguadeen',
     title: 'Linguadeen',
@@ -1199,10 +1539,12 @@ cardImage: ramadanRhythmHero,
     heroImage: touchAdhanHero,
 cardImage: touchAdhanHero,
 
-    prototypeLink: {
-      label: 'Watch Demo',
-      url: 'https://youtube.com/shorts/y567sSw5OAE?feature=share',
-    },
+videoUrl: '/videos/touch-based-adhan.mp4',
+
+liveLink: {
+  label: 'View Live Experience',
+  url: '/videos/touch-based-adhan.mp4',
+},
 
     documentationLink: {
       label: 'View Documentation',
@@ -1554,10 +1896,17 @@ export function hasPrototypeEmbed(project: Project) {
   return Boolean(project.prototypeEmbedUrl)
 }
 
-export const homepageFeaturedProjects = orderedProjects.filter(
-  (project) => project.featured,
-)
 
-export const homepageCaseStudies = orderedProjects.filter(
-  (project) => !project.featured,
-)
+export const homepageFeaturedProjects = [
+  'swahili-heritage-museum',
+  'linguadeen',
+  'globetots',
+  'karat-souq',
+].map((slug) => projects.find((project) => project.slug === slug)!)
+
+export const homepageCaseStudies = [
+  'allerease',
+  'ramadan-rhythm',
+  'fortnum-mason',
+  'touch-based-adhan',
+].map((slug) => projects.find((project) => project.slug === slug)!)

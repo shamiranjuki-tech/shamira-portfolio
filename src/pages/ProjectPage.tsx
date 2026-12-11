@@ -87,7 +87,40 @@ function ProjectPage() {
       <ProjectHero project={project} />
       <ProjectMeta project={project} />
       <ProjectOverview project={project} />
+      
+      {project.videoUrl && (
+        <section className="project-section">
+          <div className="container">
+            <p className="project-section-label">
+              Final Outcome
+            </p>
+
+            <h2 style={{ marginBottom: '24px' }}>
+              Experience the Project
+            </h2>
+
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster={project.heroImage}
+              aria-label={`${project.title} walkthrough`}
+              style={{
+                width: '100%',
+                display: 'block',
+                borderRadius: '12px',
+                backgroundColor: '#000',
+              }}
+            >
+              <source src={project.videoUrl} />
+              Your browser does not support video playback.
+            </video>
+          </div>
+        </section>
+      )}
+
       <ProjectGallery project={project} />
+
       <ProjectDetails project={project} />
 
       {nextProject && <NextProject project={nextProject} />}

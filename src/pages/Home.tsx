@@ -215,9 +215,7 @@ function Home() {
               </p>
 
               <p className="home-hero-description">
-                From insight to interface, I design thoughtful, user-centred
-                products that blend research, creativity and front-end craft.
-              </p>
+              From insight to interface, I design thoughtful, user-centred products, immersive worlds and interactive experiences that blend research, storytelling, creativity and front-end craft.              </p>
 
               <a
                 className="home-primary-button"

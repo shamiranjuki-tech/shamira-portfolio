@@ -80,9 +80,19 @@ function ProjectGallery({ project }: ProjectGalleryProps) {
   const isCuratedTwoColumn =
     project.slug === 'amana' ||
     project.slug === 'fourth-trimester' ||
-    project.slug === 'totty-cakes'
+    project.slug === 'totty-cakes' 
 
   const getImageClass = (index: number, type?: string) => {
+    if (project.slug === 'karat-souq') {
+      return index === 4
+        ? 'project-gallery-image swahili-gallery-image swahili-gallery-full'
+        : 'project-gallery-image swahili-gallery-image'
+    }
+    if (project.slug === 'swahili-heritage-museum') {
+      return index === 4
+        ? 'project-gallery-image swahili-gallery-image swahili-gallery-full'
+        : 'project-gallery-image swahili-gallery-image'
+    }
     if (project.slug === 'totty-cakes') {
       if (type === 'moodboard') {
         return 'project-gallery-image project-gallery-image-full project-gallery-image-moodboard'

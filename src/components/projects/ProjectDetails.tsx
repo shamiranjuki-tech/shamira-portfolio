@@ -94,7 +94,9 @@ function ProjectDetails({ project }: ProjectDetailsProps) {
             transition={{ duration: 0.6 }}
           >
             <div>
-              <p className="project-section-label">Live Product</p>
+            <p className="project-section-label">
+  {project.videoUrl ? 'Live Experience' : 'Live Product'}
+</p>
               <h2>Want to see it in action?</h2>
             </div>
 
