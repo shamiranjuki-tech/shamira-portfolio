@@ -1,16 +1,16 @@
 
-import karatHero from '../assets/images/projects/karat-souq/hero.png'
+import karatHero from '../assets/images/hero/hero-doha.png'
 import karatMoodboard from '../assets/images/projects/karat-souq/moodboard.png'
 import karatProvenance from '../assets/images/projects/karat-souq/provenance-research.png'
 import karatStoryboard from '../assets/images/projects/karat-souq/storyboard.png'
-import karatPassport from '../assets/images/projects/karat-souq/material-passport.png'
+import karatArchive from '../assets/images/projects/karat-souq/archive-of-life.png'
 import karatArchitecture from '../assets/images/projects/karat-souq/system-architecture.png'
 import karatBlender from '../assets/images/projects/karat-souq/blender-console.png'
 import karatPrototype from '../assets/images/projects/karat-souq/physical-prototype.png'
 import karatMadMapper from '../assets/images/projects/karat-souq/madmapper.png'
 import karatLensStudio from '../assets/images/projects/karat-souq/lens-studio.png'
 import karatOrigin from '../assets/images/projects/karat-souq/origin.png'
-import karatWeight from '../assets/images/projects/karat-souq/weight.png'
+import karatCairo from '../assets/images/projects/karat-souq/cairo.png'
 
 import swahiliHero from '../assets/images/projects/swahili-heritage-museum/hero.png'
 import swahiliMoodboard from '../assets/images/projects/swahili-heritage-museum/swahili-moodboard.png'
@@ -219,11 +219,11 @@ export const projects: Project[] = [
     heroImage: karatHero,
     cardImage: karatHero,
 
-    videoUrl: '/videos/karat-souq.mp4',
+    videoUrl: '/videos/karat-souq-compressed.mp4',
 
     liveLink: {
       label: 'View Live Experience',
-      url: '/videos/karat-souq.mp4',
+      url: '/videos/karat-souq-compressed.mp4',
     },
 
     documentationLink: {
@@ -308,8 +308,8 @@ export const projects: Project[] = [
         type: 'sketch',
       },
       {
-        src: karatPassport,
-        alt: 'Material Passport interface exploring provenance, ownership, alterations and object history',
+        src: karatArchive,
+        alt: 'Archive of a Life — The bracelet’s journey through generations',
         type: 'final-ui',
       },
       {
@@ -343,8 +343,8 @@ export const projects: Project[] = [
         type: 'final-ui',
       },
       {
-        src: karatWeight,
-        alt: 'Physical console displaying the projected weight discrepancy interface during the final film',
+        src: karatCairo,
+        alt: 'Cairo 2026 — The bracelet’s hidden history',
         type: 'installation',
       },
     ],
